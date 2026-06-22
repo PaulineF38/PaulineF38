@@ -41,8 +41,8 @@ Ingénieure agronome (option informatique), spécialisée en Data Science au **C
 | Projet | Description | Stack |
 |--------|-------------|-------|
 | [RAG CV](https://github.com/PaulineF38/rag-cv-pauline) | Chatbot qui répond aux questions sur mon CV via une pipeline RAG complète | LangChain · ChromaDB · BAAI/bge-m3 · Streamlit · Docker |
-| [DogBreed.AI](https://github.com/PaulineF38/Dog_breed_classifier) | Web app de classification de races : détection YOLO + ResNet fine-tuné, avec fiche race | React · FastAPI · YOLOv8 · PostgreSQL · Docker |
-| [Dog Breed Classifier](https://github.com/PaulineF38/Dog_breed_classifier_model) | Apprentissage du deep learning : ResNet50 fine-tuné de 46% à 86% d'accuracy sur 120 races | PyTorch · ResNet50 · Transfer Learning |
+| [Dog Breed Classifier model](https://github.com/PaulineF38/Dog_breed_classifier) | Web app de classification de races : détection YOLO + ResNet fine-tuné, avec fiche race | React · FastAPI · YOLOv8 · PostgreSQL · Docker |
+| [Dog Breed Classifier app](https://github.com/PaulineF38/Dog_breed_classifier_model) | Apprentissage du deep learning : ResNet50 fine-tuné de 46% à 86% d'accuracy sur 120 races | PyTorch · ResNet50 · Transfer Learning |
 | [Kid Story Generator](https://github.com/PaulineF38/kid_story_generator) | Génère des histoires pour enfants depuis une image via un LLM Vision multimodal | Flask · FastAPI · PostgreSQL · Docker · OpenRouter |
 | [BudJet](https://github.com/PaulineF38/budjet_management) | Gestionnaire de budget full-stack, déployé en ligne (Netlify · Render · Supabase) | Java · Spring Boot · React · PostgreSQL · JWT |
 | [SynthWave](https://github.com/PaulineF38/synth_wave_cpp) | Synthétiseur polyphonique temps réel — première expérience C++ | C++ · OpenFrameworks |
