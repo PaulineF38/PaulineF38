@@ -1,4 +1,4 @@
-# PAULINE F. — Data & Back-end
+# PAULINE FAURE — Data & Back-end
 
 Ingénieure agronome (option informatique), spécialisée en Data Science au **Campus Numérique** et avec une curiosité pour le back-end et l'architecture applicative.
 
